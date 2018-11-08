@@ -5,7 +5,8 @@ Hi, everyone, welcome to Shenzhen Keywish Technology Company. Till now, we have 
    * [keywish-Hummer-bot-v2.0](https://github.com/keywish/keywish-hummer-bot-v2.0/wiki)  
    * [keywish-Mini-balance-car](https://github.com/keywish/keywish-mini-balance-car/wiki)  
    * [keywish-Panther-tank](https://github.com/keywish/keywish-panther-tank/wiki)  
-   * [keywish-Beetle-bot](https://github.com/keywish/keywish-beetle-bot/wiki)  
+   * [keywish-Beetle-bot](https://github.com/keywish/keywish-beetle-bot/wiki) 
+   * [Keywish-Aurora-Racing](https://github.com/keywish/Aurora-Racing/wiki/Aurora-Racing-for-English-version)   
 # Development Kits Class
    * keywish-arduino-nano-kit
    * keywish-arduino-rfid-kit
