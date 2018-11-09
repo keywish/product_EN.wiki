@@ -9,7 +9,7 @@
    * [keywish-Mini-balance-car](https://github.com/keywish/product_EN/wiki/keywish-mini-balance-car)  
    * [keywish-Panther-tank](https://github.com/keywish/product_EN/wiki/keywish-panther-tank)  
    * [keywish-Beetle-bot](https://github.com/keywish/product_EN/wiki/keywish-beetle-bot) 
-   * [Keywish-Aurora-Racing](https://github.com/keywish/product_EN/wiki/Aurora-Racing)   
+   * [Keywish-Aurora-Racing](https://github.com/keywish/product_EN/wiki/Keywish-Aurora-Racing)   
 ## Development Kits Class
    * keywish-arduino-nano-kit
    * keywish-arduino-rfid-kit
