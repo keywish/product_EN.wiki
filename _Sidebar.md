@@ -19,4 +19,4 @@
    * keywish-nano-super-kit
    * keywish-arduino-mini-kit
    * keywish-uno-starter-kit
-## Development Board
+## Development Board Class
