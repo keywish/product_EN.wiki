@@ -7,7 +7,7 @@
    * [keywish-Hummer-bot](https://github.com/keywish/product_EN/wiki/keywish-hummer-bot)
    * [keywish-Hummer-bot-v2.0](https://github.com/keywish/product_EN/wiki/keywish-Hummer-bot-v2.0)  
    * [keywish-Mini-balance-car](https://github.com/keywish/product_EN/wiki/keywish-mini-balance-car)  
-   * [keywish-Panther-tank](https://github.com/keywish/keywish-panther-tank/wiki/Keywish-Panther-tank-for-English-Version)  
+   * [keywish-Panther-tank](https://github.com/keywish/product_EN/wiki/keywish-panther-tank)  
    * [keywish-Beetle-bot](https://github.com/keywish/keywish-beetle-bot/wiki/keywish-beetle-bot-for-English-version) 
    * [Keywish-Aurora-Racing](https://github.com/keywish/Aurora-Racing/wiki/Aurora-Racing-for-English-version)   
 ## Development Kits Class
